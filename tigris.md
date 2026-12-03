@@ -30,3 +30,9 @@ Manapság a fehér tigrisek állatkertekben és szórakoztatóipari eseményeken
 A fehér tigris helyzete a természetvédelem szempontjából összetett, mivel az állatkertekben történő tartás és tenyésztés gyakran nem segíti elő a faj valódi megőrzését. A fehér tigrisek szaporítása nem járul hozzá a vadon élő bengáli tigris populációjának növeléséhez, és a faj megmentését is inkább a természetes élőhelyek megóvásával és a vadon élő populációk védelmével kellene támogatni.
 
 [További információk](https://hu.wikipedia.org/wiki/Feh%C3%A9r_tigris)
+
+
+
+
+
+FISZFASZ GECICSÖCS
