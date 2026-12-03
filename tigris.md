@@ -1,5 +1,7 @@
 # Fehér tigris
 
+![white tiger](img/white-tiger.jpg)
+
 A fehér tigris egy ritka és lenyűgöző állatfaj, amely a bengáli tigris (*Panthera tigris tigris*) mutációja következtében jön létre. A fehér tigris nem külön faj, hanem egy genetikai variáns, amely a bengáli tigrisek között fordul elő. A fehér szín a tigriseknél egy recesszív génmutáció következménye, amely a narancssárga szőrzetet helyettesíti hófehér szőrzettel, miközben a fekete csíkok megmaradnak. Ez a mutáció csak akkor jelentkezik, ha mindkét szülő hordozza ezt a gént, így a fehér tigrisek rendkívül ritkák a természetben.
 
 ## Fizikai jellemzők
